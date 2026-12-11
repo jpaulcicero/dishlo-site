@@ -1104,14 +1104,16 @@ footer {
 
 .hero-cta-note {
   font-family: var(--body);
-  font-size: 0.86rem;
-  font-style: italic;
-  color: rgba(245,235,215,0.75);
+  font-size: 1.02rem;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 1.5;
+  color: rgba(245,235,215,0.95);
 }
 
-/* On light sections the note reads dark */
+/* The coming section is dark green, so the note stays light there too */
 .coming-section .hero-cta-note {
-  color: var(--text-muted);
+  color: rgba(245,235,215,0.95);
 }
 
 /* ── Trust section (dark band) ──────────────────────────────────── */

@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Dishlo — Save recipes. Plan meals. Your grocery list writes itself.</title>
-  <meta name="description" content="Dishlo turns the recipes you save into a weekly meal plan and one organized grocery list. Screenshot, snap a printed page, paste text, or upload a PDF. Now on Google Play — 14-day free trial for eligible new subscribers." />
+  <title>Dishlo — Recipe Organizer App | Grocery List Writes Itself</title>
+  <meta name="description" content="Dishlo is a meal planning app and grocery list app for your own recipes. Save screenshots or PDFs, plan, shop one list. 14-day free trial, then $6.99/month." />
   <meta name="theme-color" content="#264D2C" />
   <link rel="canonical" href="https://www.dishlo.com/" />
 
@@ -34,6 +34,25 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://www.dishlo.com/#organization",
+        "name": "Cicero Holdings LLC",
+        "url": "https://www.dishlo.com/",
+        "logo": "https://www.dishlo.com/assets/Dishlo-logo.png",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "dishlo.app@gmail.com",
+          "contactType": "customer support"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.dishlo.com/#website",
+        "name": "Dishlo",
+        "url": "https://www.dishlo.com/",
+        "publisher": { "@id": "https://www.dishlo.com/#organization" }
+      },
+      {
         "@type": "MobileApplication",
         "name": "Dishlo",
         "operatingSystem": "ANDROID",
@@ -48,15 +67,51 @@
           "priceCurrency": "USD",
           "description": "US price. Monthly subscription; 14-day free trial for eligible new subscribers. Pricing varies by country."
         },
-        "publisher": { "@type": "Organization", "name": "Cicero Holdings LLC" }
+        "publisher": { "@id": "https://www.dishlo.com/#organization" }
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
-          { "@type": "Question", "name": "Where can I get Dishlo?", "acceptedAnswer": { "@type": "Answer", "text": "Dishlo is available now on Google Play for Android. An iPhone version is planned." } },
-          { "@type": "Question", "name": "How much does Dishlo cost?", "acceptedAnswer": { "@type": "Answer", "text": "In the US, Dishlo is $6.99 per month after a 14-day free trial for eligible new subscribers. Pricing varies by country and taxes may apply. Cancel before the trial ends and you pay nothing." } },
-          { "@type": "Question", "name": "Can Dishlo import a recipe from a link?", "acceptedAnswer": { "@type": "Answer", "text": "No, and that is deliberate. Dishlo does not scrape websites. You add recipes yourself from a photo of a printed page, a screenshot, pasted text, or a PDF." } },
-          { "@type": "Question", "name": "Does Dishlo work offline?", "acceptedAnswer": { "@type": "Answer", "text": "Dishlo is built to keep working on a weak connection: plan and grocery-list changes save on your device and sync when you reconnect. Adding a new recipe needs an internet connection." } }
+          {
+            "@type": "Question",
+            "name": "Where can I get Dishlo?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Dishlo is live on Google Play for Android. An iPhone version is planned — email us at dishlo.app@gmail.com and we’ll let you know when it arrives." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get recipes into Dishlo?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Four ways: snap a photo of a printed cookbook page, add a screenshot from your camera roll, paste recipe text, or upload a PDF. Dishlo reads it, extracts the ingredients and instructions, and puts the extracted text in front of you to review before you save. You can edit the recipe afterward. Dishlo reads printed text and can’t reliably read handwriting, so for handwritten recipes, type or paste the text." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Dishlo import a recipe from a link?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No — and that’s deliberate. Dishlo doesn’t scrape websites or fetch content from URLs. Recipes belong to the people who wrote them, so you add the content yourself from sources you have access to. The URL field exists to credit and remember where a recipe came from." }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the grocery list actually work?",
+            "acceptedAnswer": { "@type": "Answer", "text": "You pick a date range and Dishlo gathers every ingredient from every meal planned in that range, combines duplicates, converts units so amounts add up properly, and sorts everything by store category. Pantry Check lets you hide things you already have before you head out." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work offline?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Your plans and grocery lists keep working on a weak connection and sync automatically when you reconnect. Adding a new recipe needs a connection." }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my data?",
+            "acceptedAnswer": { "@type": "Answer", "text": "It stays yours. No ads, no selling data, and your content is private to your account. Read the plain-English details in our Privacy Policy at https://www.dishlo.com/privacy.html." }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does it cost, and how do I cancel?",
+            "acceptedAnswer": { "@type": "Answer", "text": "In the US, Dishlo is $6.99 a month after a 14-day free trial for eligible new subscribers. Pricing varies by country and taxes may apply — Google Play shows your exact price before you subscribe. Cancel any time in your Google Play subscription settings — if you cancel before the trial ends, you pay nothing. Deleting the app does not cancel your subscription." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I delete my account and data?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, any time — in the app under Account, or by email. See how to delete your account at https://www.dishlo.com/delete-account.html." }
+          }
         ]
       }
     ]
@@ -109,8 +164,9 @@
         </div>
 
         <p class="hero-tagline">
-          Save recipes from screenshots, printed pages, or PDFs. Plan your week.
-          Dishlo turns every planned meal into one organized grocery list —
+          Dishlo is a recipe organizer app for the recipes you already save —
+          from screenshots, printed pages, or PDFs. Plan your week, and Dishlo
+          turns every planned meal into one organized grocery list —
           combined, categorized, and ready for the store.
         </p>
 
